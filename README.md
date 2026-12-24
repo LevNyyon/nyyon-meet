@@ -1,7 +1,7 @@
 # Nyyon Meet
 
 **Your own video meetings.** Send a link, your guest clicks it, types a name and is in the call, in the browser. Every call is recorded
-and transcribed per speaker. It runs on your own Cloudflare account, under your company's name. Site: [nyyon.com/meet](https://nyyon.com/meet/)
+and transcribed per speaker. It runs on your own Cloudflare account, under your company's name. Site: [meet.nyyon.com](https://meet.nyyon.com/)
 
 ![A call in Nyyon Meet](docs/img/call.png)
 

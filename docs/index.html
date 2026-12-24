@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nyyon Meet: your own video meetings, recorded and transcribed</title>
 <meta name="description" content="Open source video meetings on your own Cloudflare account. Guests join from a link in the browser. Every call is recorded and transcribed per speaker. Meetings and one to many podcasts.">
-<link rel="canonical" href="https://nyyon.com/meet/"><meta property="og:title" content="Nyyon Meet: your own video meetings, recorded and transcribed"><meta property="og:description" content="Open source video meetings on your own Cloudflare account. Guests join from a link in the browser. Every call is recorded and transcribed per speaker."><meta property="og:type" content="website"><meta property="og:url" content="https://nyyon.com/meet/"><meta property="og:image" content="https://nyyon.com/meet/img/call.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://meet.nyyon.com/"><meta property="og:title" content="Nyyon Meet: your own video meetings, recorded and transcribed"><meta property="og:description" content="Open source video meetings on your own Cloudflare account. Guests join from a link in the browser. Every call is recorded and transcribed per speaker."><meta property="og:type" content="website"><meta property="og:url" content="https://meet.nyyon.com/"><meta property="og:image" content="https://meet.nyyon.com/img/call.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-8%20-5%2080%2080%22%3E%3Cpath%20fill%3D%22%230A0A0A%22%20d%3D%22M33%2C0%20L64%2C0%20L64%2C66%20L33%2C50%20L33%2C0%20Z%20M0%2C4%20L31%2C20%20L31%2C70%20L0%2C70%20L0%2C4%20Z%22%2F%3E%3C%2Fsvg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -194,5 +194,5 @@ function show(v) { call.dataset.v = v; for (const b of steps) b.classList.toggle
 for (const b of steps) b.onclick = () => { clearInterval(auto); show(b.dataset.v); };
 if (matchMedia('(prefers-reduced-motion: reduce)').matches) clearInterval(auto);
 </script>
-<script src="/tracker.js" defer></script>
+<script src="https://nyyon.com/tracker.js" defer></script>
 </body></html>
