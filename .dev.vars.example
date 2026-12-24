@@ -1,0 +1,3 @@
+KEY=local-key
+BASE_URL=http://localhost:8829
+COMPANY=Acme
