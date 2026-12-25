@@ -9,7 +9,7 @@ import { partKey, sayKey } from '../gateways/files.js';
 import { transcribe } from '../tools/transcribe.js';
 import { LIMITS } from '../lib/knowledge.js';
 
-const no = (msg, status = 400) => Response.json({ msg }, { status });
+const no = (msg, status = 400) => Response.json({ msg, error: msg }, { status });
 const MIME = /^(video|audio)\/(webm|mp4)\b[\w;=.," -]*$/;
 export default { slug: 'room', async handle(req, env, ctx, url) {
   const r = url.pathname.match(/^\/r\/([\w-]{16})(?:\/(ws|ice|track|part|say))?$/);
