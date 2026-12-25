@@ -16,7 +16,8 @@ export default { slug: 'room', async handle(req, env, ctx, url) {
   if (!r) return null;
   const [, id, what] = r, q = k => url.searchParams.get(k) || '';
   const m = await env.DB.prepare('SELECT * FROM meetings WHERE id = ?').bind(id).first();
-  if (!m || m.closed) return what ? no('This room is closed.', 410) : plain({ title: m ? 'This room is closed' : 'This room does not exist', text: m ? 'Ask your host for a new link.' : 'Check the link in your invite.', status: m ? 410 : 404 });
+  // a room closed in the middle of a call still takes what was already being recorded
+  if (!m || (m.closed && what !== 'part' && what !== 'say')) return what ? no('This room is closed.', 410) : plain({ title: m ? 'This room is closed' : 'This room does not exist', text: m ? 'Ask your host for a new link.' : 'Check the link in your invite.', status: m ? 410 : 404 });
   const room = env.ROOM.get(env.ROOM.idFromName(id));
 
   if (!what || what === 'ws') {
