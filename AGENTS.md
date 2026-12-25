@@ -41,6 +41,8 @@ watch and chat and send nothing.
 - After a call `src/tools/tell.js` posts it to `WEBHOOK_URL` if there is one.
 - One owner: the install key (`KEY`, its copy is `.key`) opens `/admin` and the API. No accounts and no email in it.
 - `wrangler.json` is the template. `deploy.json` is this install, written by `scripts/setup.mjs`, never in git.
+- The installer waits until the domain's own name server knows the new address before it opens it. Do not simplify that away: a computer that
+  asks too early remembers "not found" for half an hour.
 
 **Run it here**: copy `.dev.vars.example` to `.dev.vars`, `npm run dev`, open http://localhost:8829/start#key=local-key. Workers AI is real
 in dev too, so it needs their Cloudflare login (`CLOUDFLARE_ACCOUNT_ID` when they have several accounts).
